@@ -25,7 +25,7 @@ on:
   push:
     branches: [main]
   workflow_run:
-    workflows: [FP1, FP2, FP3, Q, R, SQ, SR, pre, Drivers and Corners, Drivers and Corners 1, Drivers and Corners 2, Drivers and Corners 3, Drivers and Corners 4, Drivers and Corners 5, Drivers and Corners 6, Drivers and Corners 7, Drivers and Corners 8, Drivers and Corners 9, Drivers and Corners 10, genCorners, genTel, genTelQ, LappyTimey, SessionLappyTimey]
+    workflows: [FP1, FP2, FP3, Q, R, SQ, SR, pre, Drivers and Corners, Drivers and Corners 1, Drivers and Corners 2, Drivers and Corners 3, Drivers and Corners 4, Drivers and Corners 5, Drivers and Corners 6, Drivers and Corners 7, Drivers and Corners 8, Drivers and Corners 9, Drivers and Corners 10, genCorners, genTel, genTelQ, LappyTimey, SessionLappyTimey, Season files]
     types: [completed]
 
 permissions:
